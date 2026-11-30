@@ -275,3 +275,4 @@ cobrancapro/media/
 .ipython/
 .env
 .envs/*
+.venv/
