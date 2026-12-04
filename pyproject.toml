@@ -39,7 +39,7 @@ dependencies = [
   "uvicorn-worker==0.4.0",
   "uvicorn[standard]==0.54.0",
   "whitenoise==6.12.0",
-  "pandas==2.2.3",
+  "pandas==3.1.1",
   "openpyxl==3.1.5",
   "httpx==0.27.2",
   "weasyprint==62.3",
